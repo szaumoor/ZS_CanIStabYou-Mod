@@ -2,9 +2,8 @@
 
 ## Fixes
 
-- Fix bug in the invisibility detection fix for Abazigal which was removing backstab immunity instead of invisibility detection
-- Added proper exclusions in the group of invisibility detection components
+- Component 300 was patching everything to become immune to backstabs. Silly me.
 
-## New components
+## Other
 
-- Rune Assassins cannot see through invisibility (BG2EE)
+- Documentation improvements

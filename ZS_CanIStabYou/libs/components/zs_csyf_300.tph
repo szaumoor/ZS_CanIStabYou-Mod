@@ -23,6 +23,7 @@ BEGIN
         eff_offset += effect_size
     END
     result = found
+    found_detection = result
 END
 
 OUTER_SET opcode = 193
